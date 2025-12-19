@@ -1,7 +1,10 @@
+import java.awt.*;
+
 public class Tree {
     double heightFt;
     double trunkDiameterInches;
     TreeType treeType;
+    static Color TRUNK_COLOR = new Color(102,51,0);
 
     Tree(double heightFt, double trunkDiameterInches, TreeType treeType){
         this.heightFt = heightFt;
@@ -12,6 +15,12 @@ public class Tree {
     void grow(){
         this.heightFt = this.heightFt + 10;
         this.trunkDiameterInches = this.trunkDiameterInches + 1;
+    }
+
+    void announceTallness(){
+        if (this.heightFt > 100) {
+            System.out.println("This tree " + this.treeType + " is tall enough");
+        }
     }
 
 }

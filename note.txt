@@ -1,0 +1,8 @@
+Class(blueprint)s object is called as Instance.
+Instances consists of instance members.
+
+Static member will be tied up with class itself and
+that members are loaded at class loading.
+
+We cant use instance member variables inside the
+static methods.
