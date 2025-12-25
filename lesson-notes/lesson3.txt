@@ -1,0 +1,14 @@
+Encapsulation
+
+one of the four main principles of object-oriented-programming in Java
+
+"binding state and behavior together into a single unit"
+"combining data and code acting on that data"
+"Java classes allow us to bind together data and related functionality"
+
+"everything needs to be restricted,no direct access"
+"we need clear interface between our class and rest of the program"
+
+"less code change for a refactoring change"
+
+
